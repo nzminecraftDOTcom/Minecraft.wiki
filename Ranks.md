@@ -1,7 +1,7 @@
 # NZnetwork Server Ranks
 Here is a list of ranks incase you were interested
 
-# Staff ranks
+# [Staff](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Staff) ranks
 
 ## NZnetwork 
 
