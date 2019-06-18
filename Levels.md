@@ -58,4 +58,4 @@ Access to:
 3. Ask that player nicely to inspect your creations, they will give an approval or denial
 4. If approved: Seek a staff member and move on to step
 5. If denied: Ask what can be improved, don't take it to heart, it is just a players opinion. Jump to step 1
-6. Locate a Staff member
+6. Locate a [Staff Member](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Staff)
