@@ -1,0 +1,14 @@
+# Before the 1.13.2 update and server merge
+### Any pre 1.13.2 home you wish to access, you need to be on the server where it was set originally, If you set it in build pre 1.13.2, you must be on the build server to access that home
+You may access your homes set before NZnetwork was upgraded to 1.13 by running the following commands
+
+* `/oldhome [homename]`
+* `/multihome:home [homename]`
+
+# After the 1.13.2 update and server merge
+
+To move your homes over to the new global system `meaning you can access them from any server except hardcore`
+
+* `Go to your home using the commands above` - If you do not have a home skip this step
+* run `/sethome [homename]` to save the home
+* Done
