@@ -7,4 +7,5 @@
 * [Set Homes](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Set-Homes)
 * [Server Ranks](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Ranks)
     * [Levels](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels)
+    * [Level up](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels#applying-for-a-level-step-by-step)
     * [Staff List](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Staff)
