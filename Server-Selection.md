@@ -10,8 +10,7 @@ When you are already in a game, for example Skygrid and you wish to jump over to
 
 You can also access the server via `/warp [servername]`
 
-#### Current server commands and a description:
-
+#### Current server teleport commands
 * `/Archive` - Old closed down worlds from past events or survival worlds
 * `/Build` - 3 worlds, Starter City, Build and Flatlands, all with creative mode access*
 * `/Tasman` - Regular old Vanilla Survival with warps, sethomes, build protection etc.
