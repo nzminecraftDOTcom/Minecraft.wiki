@@ -9,3 +9,4 @@
     * [Levels](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels)
     * [Level up](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels#applying-for-a-level-step-by-step)
     * [Staff List](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Staff)
+* [Donate](http://nzminecraft.buycraft.net/category/1313573)
