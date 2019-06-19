@@ -1,1 +1,1 @@
-Servers
+NZnetwork Wiki
