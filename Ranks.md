@@ -46,6 +46,7 @@ Trialmods have access to a limited number of commands in order to train them on 
 # Donor Ranks
 All donor ranks are 100% optional and NZnetwork will always be free to play
 Any donor rank is kept for life, any subsequent donations after an initial donation will stack and you can go up donor ranks that way.
+If you wish to donate to our server, you can click [here](http://nzminecraft.buycraft.net/category/1313573) or you can run `/buy` as an in game command.
 
 ## Kiwi
 
