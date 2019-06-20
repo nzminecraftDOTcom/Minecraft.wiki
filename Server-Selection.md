@@ -15,5 +15,5 @@ You can also access the server via `/warp [servername]`
 * [/Build](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Current-Servers#build--freebuild) - 3 worlds, Starter City, Build and Flatlands, all with creative mode access*
 * [/Tasman](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Current-Servers#tasman) - Regular old Vanilla Survival with warps, sethomes, build protection etc.
 * [/Hardcore](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Current-Servers#hardcore) - Regular old Vanilla Survival with no build protection, one sethome, no warps etc.
-* [/Skygrid](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Current-Servers#skyblock) - You get an island in the sky. Don't fall
+* [/Skyblock](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Current-Servers#skyblock) - You get an island in the sky. Don't fall
 * [/Skygrid](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Current-Servers#skygrid) - Chaos
