@@ -6,6 +6,7 @@
 * [Current Servers](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Current-Servers)
     * [Server Selection](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Server-Selection)
 * [Set Homes](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Set-Homes)
+* [Land Claiming](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Land-Claims#claiming-land)
 * [Server Ranks](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Ranks)
     * [Levels](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels)
     * [Level up](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels#applying-for-a-level-step-by-step)
