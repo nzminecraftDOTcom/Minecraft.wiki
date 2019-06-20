@@ -1,5 +1,7 @@
 # NZnetwork Minecraft server rules
 
+#### This page may be updated at any time
+
 * Clean chat `You must keep all game chat PG and friendly, no swearing, rude language or images or attempting to avoid/avoiding the swear filters, any messages testing the system will result in action being taken`
 
 * Do not abuse server bugs `report any bugs found to a staff member so they can be fixed`
