@@ -8,6 +8,7 @@
 * [Set Homes](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Set-Homes)
     * [Warps](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Warps#server-warps)
 * [Land Claiming](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Land-Claims#claiming-land)
+    * [Chest Protection](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Chest-Protection)
 * [Server Ranks](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Ranks)
     * [Levels](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels)
     * [Level up](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels#applying-for-a-level-step-by-step)
