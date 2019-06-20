@@ -1,9 +1,11 @@
 # NZnetwork Server Ranks
-Here is a list of ranks incase you were interested
+
 See also
 * [Levels](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels)
 * [Level Up](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels#applying-for-a-level-step-by-step)
 * [Staff List](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Staff)
+
+Here is a list of ranks incase you were interested
 
 # [Staff](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Staff) ranks
 
