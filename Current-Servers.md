@@ -32,7 +32,7 @@ All servers have unlimited set homes except Hardcore
 
 ### Archive
 
-*5 current archived worlds **(/mvtp commands only accessible on the Archive server)
+* 5 current archived worlds **(/mvtp commands only accessible on the Archive server)
     * Survival 2011
         * /mvtp survival2011
     * City
