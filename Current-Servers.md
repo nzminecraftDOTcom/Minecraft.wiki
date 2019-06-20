@@ -17,7 +17,7 @@ All servers have unlimited set homes except Hardcore
 
 ### Build / Freebuild
 `/warp build` or `/build`
-* 3 active worlds (/mvtp commands only usable when you are on the build server)
+* 3 active worlds **(/mvtp commands only accessible on the build server)**
      * Build - Regular terrain for creative building
          * `/warp build` or `/mvtp build`
      * Flatlands - Flat world with grass for large builds
@@ -32,6 +32,17 @@ All servers have unlimited set homes except Hardcore
 
 ### Archive
 
+*5 current archived worlds **(/mvtp commands only accessible on the Archive server)
+    * Survival 2011
+        * /mvtp survival2011
+    * City
+        * /mvtp city
+    * Survival (Original)
+        * /mvtp survival
+    * free (original freebuild)
+        * /mvtp free
+    * Christchurch
+        * /mvtp christchurch
 * Building is disabled
 * /fly and adventure mode enabled for viewing
 * Invincible
