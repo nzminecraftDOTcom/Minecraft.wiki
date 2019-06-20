@@ -17,10 +17,14 @@ All servers have unlimited set homes except Hardcore
 
 ### Build / Freebuild
 `/warp build` or `/build`
-* 3 active worlds
+* 3 active worlds (/mvtp commands only usable when you are on the build server)
      * Build - Regular terrain for creative building
+         * `/warp build` or `/mvtp build`
      * Flatlands - Flat world with grass for large builds
-     * Starter City - Flat world where all players are given creative mode by default in order to earn a [level](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels#nznetwork-building-levels)
+          * `/warp flatlands` or `/mvtp flatlands`
+     * Starter City - Flat world where all players are given creative mode by default in order to earn a [level]
+          * `/warp starter` or `/mvtp startercity`
+(https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels#nznetwork-building-levels)
 * No hostile mob spawning except for use of Spawn Eggs
 * Passive mob spawning is enabled
 * You are invincible nothing can hurt you
