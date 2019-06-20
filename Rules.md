@@ -1,0 +1,31 @@
+# NZnetwork Minecraft server rules
+
+* Clean chat `You must keep all game chat PG and friendly, no swearing, rude language or images or attempting to avoid/avoiding the swear filters, any messages testing the system will result in action being taken`
+
+* Do not abuse server bugs `report any bugs found to a staff member so they can be fixed`
+
+* Be nice to all players `If someone asks you to stop doing something or to leave their base/area please do so`
+
+* Looting/stealing `Never ever loot or steal from players chests, this includes "trading" with them without them first agreeing.` **This rule does not apply to the Hardcore server**
+
+* PVP `Both players must agree on PVP before beginning except for in the Hardcore server`
+
+* Advertising `Don't advertise other servers or discords; On the discord or the Minecraft server`
+
+* Don't spam in chat `Repeat messages, random key presses, constantly linking to things when asked to stop etc`
+
+* Don't be a jerk or attempt to start trouble on the server `See the be nice to all players rule`
+
+* Don't spawn camp `Waiting at spawn to kill players is not allowed, on any server`
+
+* Don't ask staff for items in Survival worlds `Unless it is a genuine server error or theft has occurred`
+
+* Bans `Do not discuss these in chat, ask about them or make hints about them, they are between staff and the member involved, nobody else is interested in it`
+
+* Alts `Alt accounts may be used, for video production, afk farms etc. Alts are not allowed to be used on the Hardcore server`
+
+* Do not use client modifications / cheats `Hacked clients, stolen alt accounts etc will result in a permanent ban on any account you bring onto the server regardless of how long you have been a member of NZnetwork`
+
+* Do not argue with anybody `take it to a private message or bring it to the attention of a staff member if it is serious`
+
+
