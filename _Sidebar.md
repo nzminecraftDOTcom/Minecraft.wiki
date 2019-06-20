@@ -4,25 +4,25 @@
 * [Connection Info](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Connection-Info)
 * [Rules](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Rules)
 
-##### Servers
+#### Servers
 * [Current Servers](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Current-Servers)
     * [Server Selection](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Server-Selection)
 
-##### Navigation
+#### Navigation
 * [Set Homes](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Set-Homes)
 * [Teleporting](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Teleporting)
 * [Warps](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Warps#server-warps)
 
-##### Protection
+#### Protection
 * [Land Claiming](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Land-Claims#claiming-land)
 * [Chest Protection](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Chest-Protection)
 
-##### Ranks
+#### Ranks
 * [Server Ranks](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Ranks)
 * [Levels](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels)
     * [Level up](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels#applying-for-a-level-step-by-step)
 * [Staff List](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Staff)
 
-##### Other
+#### Other
 * [FAQ](https://github.com/nzminecraftDOTcom/Minecraft/wiki/FAQ)
 * [Donate](http://nzminecraft.buycraft.net/category/1313573)
