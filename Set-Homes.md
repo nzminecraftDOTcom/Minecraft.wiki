@@ -12,3 +12,6 @@ To move your homes over to the new global system `meaning you can access them fr
 * `Go to your home using the commands above` - If you do not have a home skip this step
 * run `/sethome [homename]` to save the home
 * Done
+
+### Deleting homes
+* `/homedel [name]` or `/deletehome [name]`
