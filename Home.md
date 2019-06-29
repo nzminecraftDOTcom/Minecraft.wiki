@@ -6,9 +6,6 @@ Our Discord https://discord.gg/YnDH33U
 
 ## Select an option below for information on that topic
 
-**NZnetwork Wiki**
-
-* [Home](https://github.com/nzminecraftDOTcom/Minecraft/wiki)
 * [Connection Info](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Connection-Info)
 * [Rules](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Rules)
 * [Basic Commands](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Basic-Commands)
