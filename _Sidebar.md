@@ -3,6 +3,7 @@
 * [Home](https://github.com/nzminecraftDOTcom/Minecraft/wiki)
 * [Connection Info](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Connection-Info)
 * [Rules](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Rules)
+* [Basic Commands](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Basic-Commands)
 
 #### Servers
 * [Current Servers](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Current-Servers)
