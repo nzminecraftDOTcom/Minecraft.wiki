@@ -17,3 +17,10 @@ You can also access the server via `/warp [servername]`
 * [/Hardcore](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Current-Servers#hardcore) - Regular old Vanilla Survival with no build protection, one sethome, no warps etc.
 * [/Skyblock](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Current-Servers#skyblock) - You get an island in the sky. Don't fall
 * [/Skygrid](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Current-Servers#skygrid) - Chaos
+
+
+## World teleporting
+Changing game play worlds within a game server (For example, Build Server with 3 build worlds)
+Supported on some servers only - Hardcore is not supported
+- /mvl will list worlds available to you
+- /mvtp [worldname] will teleport you to that world
