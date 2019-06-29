@@ -8,6 +8,8 @@
 
 ### Level descriptions
 
+#### Commands for each level stack, lv5 gets Lv4, 3, 2, 1 commands etc.
+
 ## Lv1
 The default level for any new player to the server
 
