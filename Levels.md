@@ -67,7 +67,7 @@ Access to:
 4. If approved: Seek a staff member and move on to step, the player who approved you should place a sign with their approval so we have proof of an initial approval
 5. If denied: Ask what can be improved, don't take it to heart, it is just a players opinion. Jump to step 1
 6. Locate a [Staff Member](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Staff) and ask them to create you a warp to your build. The staff member should tell you the warp name they have set for you
-7. Optional but highly recommended: Create an application on the discord server under "Level Applications"
+7. Optional but highly recommended: Create an application on the discord server under "Level Applications" being sure to keep to the format to make it easier for people to follow!
 8. Players may now come past and vote their thoughts, if they approve they will place a sign with their username and the text "approved" somewhere on the sign so we know they approve your creations
 9. When you have 4 signs placed down with approvals, seek a staff member again who may now promote you to your level
 10. Enjoy
