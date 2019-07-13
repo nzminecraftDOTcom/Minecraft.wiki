@@ -8,6 +8,8 @@
 
 * **Be nice to all players** `If someone asks you to stop doing something or to leave their base/area please do so`
 
+* ** DO NOT GRIEF EVER** `Griefing is not permitted at any time on any of the servers` **Hardcore is excluded from this rule**
+
 * **Looting/stealing** `Never ever loot or steal from players chests, this includes "trading" with them without them first agreeing.` **This rule does not apply to the Hardcore server**
 
 * **PVP** `Both players must agree on PVP before beginning except for in the Hardcore server`
