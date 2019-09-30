@@ -1,3 +1,5 @@
+# If you have changed your username you WILL need to request that your OLD HOMES be moved over to your new name, as they are NOT stored by UUID and you will not have access to them!
+
 # Before the 1.13.2 update and server merge
 ### Any pre 1.13.2 home you wish to access, you need to be on the server where it was set originally, If you set it in build pre 1.13.2, you must be on the build server to access that home
 You may access your homes set before NZnetwork was upgraded to 1.13 by running the following commands
