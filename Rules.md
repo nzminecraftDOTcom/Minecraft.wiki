@@ -2,17 +2,17 @@
 
 #### This page may be updated at any time
 
-* **Clean chat** `You must keep all game chat PG and friendly, no swearing, rude language or images or attempting to avoid/avoiding the swear filters, any messages testing the system will result in action being taken`
+* **Clean chat** `You must keep all game chat PG and friendly, no swearing, rude language or images or attempting to avoid/avoiding the swear filters, any messages testing the system will result in action being taken - ALL SERVERS`
 
-* **Do not abuse server bugs** `report any bugs found to a staff member so they can be fixed`
+* **Do not abuse server bugs** `report any bugs found to a staff member so they can be fixed - Bugs (Duping etc) are allowed to be used so long as they are GAME side and not server bugs in Anarchy only`
 
 * **Be nice to all players** `If someone asks you to stop doing something or to leave their base/area please do so`
 
-* ** DO NOT GRIEF EVER** `Griefing is not permitted at any time on any of the servers` **Hardcore is excluded from this rule**
+* ** DO NOT GRIEF EVER** `Griefing is not permitted at any time on any of the servers` **Hardcore and Anarchy are excluded from this rule**
 
-* **Looting/stealing** `Never ever loot or steal from players chests, this includes "trading" with them without them first agreeing.` **This rule does not apply to the Hardcore server**
+* **Looting/stealing** `Never ever loot or steal from players chests, this includes "trading" with them without them first agreeing.` **This rule does not apply to the Hardcore or Anarchy server**
 
-* **PVP** `Both players must agree on PVP before beginning except for in the Hardcore server`
+* **PVP** `Both players must agree on PVP before beginning except for in the Hardcore, Ultimate Survival and Anarchy server`
 
 * **Advertising** `Don't advertise other servers or discords; On the discord or the Minecraft server`
 
@@ -21,7 +21,7 @@
 * **Don't be a jerk or attempt to start trouble on the server** `See the be nice to all players rule`
     * Don't be annoying and annoy other players with silly questions over and over either.
 
-* **Don't spawn camp** `Waiting at spawn to kill players is not allowed, on any server`
+* **Don't spawn camp** `Waiting at spawn to kill players is not allowed, on any server - Excludes Anarchy`
 
 * **Don't ask staff for items in Survival worlds** `Unless it is a genuine server error or theft has occurred`
 
