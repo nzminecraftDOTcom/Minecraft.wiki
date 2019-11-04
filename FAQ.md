@@ -8,7 +8,7 @@
 
 ### I can't get on the server, please help!
 
-> Make sure you are running the correct version for the server. We are currently on Minecraft 1.13.2
+> Make sure you are running the correct version for the server. We are currently on Minecraft 1.14.4
 Check you are using the correct IP address; Either `nzminecraft.com` or `minecraft.nznetwork.co.nz` will work
 
 ### What mods can I use on your server
