@@ -58,16 +58,11 @@ All servers have unlimited set homes except Hardcore
 * PVP is allowed
 * One set home by sleeping in a bed
 
-### Skyblock
-`/warp skyblock` or `/skyblock`
-* Island in the sky
-* Falling sucks
-* Keep inventory is turned on
-* Mob griefing is turned off
-* Set homes
-* Team Islands
+### World Edit Build
+Access through the hub portal
+* Level 2 and above get access to World Edit
 
-### Skygrid
-`/warp skygrid` or `/skygrid`
-* Apsolute chaos
-* Mineable spawners
+### Minigame servers:
+These servers are accssed through the Hub Portals
+- UHC
+- Build Battle
