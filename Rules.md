@@ -1,6 +1,6 @@
 # NZnetwork Minecraft server rules
 
-#### This page may be updated at any time
+#### This page may be updated at any time, these rules are non-negotiable
 
 * **Clean chat** `You must keep all game chat PG and friendly, no swearing, rude language or images or attempting to avoid/avoiding the swear filters, any messages testing the system will result in action being taken - ALL SERVERS`
 
@@ -34,5 +34,5 @@
 * **Do not argue with anybody** `take it to a private message or bring it to the attention of a staff member if it is serious`
 
 
-**Bans** `You are responsible for anything your account does on the NZnetwork Minecraft server and or NZnetwork Discord server. It does not matter who is on the account at the time, if the account has a ban issued the ban will stay in place. NZnetwork are not responsible for what goes on when your account is in use.' **This is non-negotiable**.
+**Bans:** You are responsible for anything your account does on the NZnetwork Minecraft server and or NZnetwork Discord server. It does not matter who is on the account at the time, if the account has a ban issued the ban will stay in place. NZnetwork are not responsible for what goes on when your account is in use. **This is non-negotiable**.
 
