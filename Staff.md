@@ -13,6 +13,7 @@
 * NzBagels
 * Techno_Bogan
 * niphonyx
+* RadicalAntics
 
 ## Moderators
 * obi_pom_kenobi
@@ -23,10 +24,10 @@
 * nzpablo
 * Haku77
 * corbingoose
-* RadicalAntics
+* Hophsta
+* Vengeance1
 * Midgetminer14
 
 ## Trial Moderators
-* Hophsta
-* trainlover38
+None currently
 
