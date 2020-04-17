@@ -11,7 +11,7 @@ Here is a list of ranks incase you were interested
 
 ## NZnetwork 
 
-Identified in game by a pink **NZN** tag beside their name and a pink username
+Identified in game by a pink **staff** tag beside their name and a pink username
 
 * `Server administrators with full access to everything NZnetwork related on the server and discord`
 * `Can join full servers`
@@ -21,7 +21,7 @@ Identified in game by a pink **NZN** tag beside their name and a pink username
 
 ## Admins
 
-Identified in game by a dark red **A** beside their name and a dark red username
+Identified in game by a dark red **staff** beside their name and a dark red username
 
 * `Access to World Edit`
 * `Access to most World Edit commands`
@@ -31,7 +31,7 @@ Identified in game by a dark red **A** beside their name and a dark red username
 
 ## Mods
 
-Identified in game by a red **M** beside their name and a red username
+Identified in game by a light red **staff** beside their name and a red username
 
 * `Can promote up to Lv4`
 * `Abilities to ban/mute trouble makers`
@@ -40,7 +40,7 @@ Identified in game by a red **M** beside their name and a red username
 
 ## Trial Mods
 
-Identified by the light green **TM** beside their name and a light green username
+Identified by the light green **Trial Mod** beside their name and a light green username
 Trialmods are regular members who we deem to be mature and trustworthy to hold the title of Trialmod on NZnetwork
 Trialmods have access to a limited number of commands in order to train them on moderating the NZnetwork servers, trials usually last from a couple of weeks to a couple of months or more, this is all depending on the experience you have and the playtime the user has on the NZnetwork server
 `You can not buy this rank, it is not for sale and asking for it will not get you anywhere.`
