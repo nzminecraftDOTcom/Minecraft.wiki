@@ -72,16 +72,16 @@ Access to:
 9. When you have 4 signs placed down with approvals, seek a staff member again who may now promote you to your level
 10. Enjoy
 
-## Pixel Art Submissions
+## Pixel Art and/or statue Submissions (Must be original and not a copy of any skin)
 May only be used for Lv2 and Lv3 applications only
 ##### Lv2
-- 3 submissions of 20x20 or larger images. These can be pretty simple.
-- 2 submissions of 20x20 or larger, these need to look good.
-- 1 submission of 25x25 or larger, this needs to be very impressive.
+- 3 submissions of 20x20 or larger images or 3 original statues. These can be pretty simple.
+- 2 submissions of 20x20 or larger, or 2 well detailed statues these need to look good.
+- 1 submission of 30x30 or larger, or 1 highly detailed impressive original statue, this needs to be very impressive.
 
 ##### Lv3
-- two submissions of 80x80 or larger, these need to look good.
-- One submission of over 80x80, this needs to be very impressive
+- two submissions of 80x80 or larger, or 4 highly detailed statues, these need to look good.
+- One submission of over 80x80, or 2 extremely detailed impressive original statues this needs to be very impressive
 
 
 # Notes
