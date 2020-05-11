@@ -20,6 +20,7 @@
 
 * **Don't be a jerk or attempt to start trouble on the server** `See the be nice to all players rule`
     * Don't be annoying and annoy other players with silly questions over and over either.
+    * Don't toe the line, we don't want people on our server who do that, you will be removed.
 
 * **Don't spawn camp** `Waiting at spawn to kill players is not allowed, on any server - Excludes Anarchy`
 
