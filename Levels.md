@@ -88,5 +88,6 @@ May only be used for Lv2 and Lv3 applications only
 * Mods may only promote up to Lv4
 * Mods and above may approve any level regardless of their level
 * Admins may only promote up to Lv6
-* NZnetwork members may approve any levels and promote to any level
+* NZnetwork operators may promote a player to any level regardless of builds, approval or denial votes etc.
+* NZnetwork operators may approve any levels and promote to any level
 * Cheating on an application or for a build will result in a level demotion and your application denied
