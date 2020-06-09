@@ -49,6 +49,13 @@ Trialmods have access to a limited number of commands in order to train them on 
 * `Limited access to ban/mute commands`
 * `Ability to become invisible`
 
+## Community Manager (CM)
+Identified by a light green CM before their name, as well as a light green username.
+Community Managers are what you would see on other servers labelled "helpers". They are there to sort minor issues in game i.e someone is swearing in chat, or someone has a small issue using commands, community managers are there to offer assistance in those circumstances. 
+Community managers are not required to be online, nor are they required to assist, this rank is given to players who we see taking part in the server and looking after the community.
+
+* `They have the ability to warn and temporarily mute players`
+
 # Donor Ranks
 * All donor ranks are 100% optional and NZnetwork will always be free to play
 * Any donor rank is kept for life, any subsequent donations after an initial donation will stack and you can go up donor ranks that way.
