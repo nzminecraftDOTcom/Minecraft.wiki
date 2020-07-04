@@ -8,34 +8,34 @@
 
 ### Level descriptions
 
-#### Commands for each level stack, lv5 gets Lv4, 3, 2, 1 commands etc.
+#### Commands for each level stack, l5 gets L4, 3, 2, 1 commands etc.
 
-## Lv1
+## L1
 The default level for any new player to the server
 
-## Lv2
+## L2
 Achieved by building a 20x20 minimum good looking build in any world
 
 Access to:
 * `Creative mode in Creative worlds only`
 * `/glow: black, white`
 
-## Lv3
+## L3
 Achieved by building 4 20x20 minimum good looking builds in any world
 
 Access to:
 * `/glow darkblue`
 * `More soon`
 
-## Lv4
+## L4
 Achieved by building 6 very good creations and having 4 or more weeks of server activity
 
 Access to:
-* `/Dawn and /day [world] in creative worlds`
+* `/time dawn and /time day in creative worlds`
 * `/glow darkaqua`
 * `More soon`
 
-## Lv5
+## L5
 Achieved by building 4 excellent creations and having 4 or more months of server activity
 
 Access to:
@@ -43,21 +43,21 @@ Access to:
 * `/item [item] in creative worlds`
 * `More soon`
 
-## Lv6
+## L6
 Achieved by building an outstanding creation and having 1 year or more of server activity
 
 Access to:
-* `/night /dusk [world] in creative worlds`
+* `/time night /time dusk in creative worlds`
 * `/glow green`
-* `A fancy green Lv6 tag`
+* `A fancy green L6 tag`
 
-## Lv7
-Achieved by already being Lv6 first, Lv7 builds are required to be built in 100% survival with very, very minimal outside help from world edit and by having 2 or more years of server activity
+## L7
+Achieved by already being L6 first, L7 builds are required to be built in 100% survival with very, very minimal outside help from world edit and by having 2 or more years of server activity
 
 Access to:
 * `It's a surprise`
 * `/glow darkgreen`
-* `Super fancy Lv7 tag`
+* `Super fancy L7 tag`
 
 # Applying for a level step by step
 
@@ -73,21 +73,21 @@ Access to:
 10. Enjoy
 
 ## Pixel Art and/or statue Submissions (Must be original and not a copy of any skin)
-May only be used for Lv2 and Lv3 applications only
-##### Lv2
+May only be used for L2 and L3 applications only
+##### L2
 - 3 submissions of 20x20 or larger images or 3 original statues. These can be pretty simple.
 - 2 submissions of 20x20 or larger, or 2 well detailed statues these need to look good.
 - 1 submission of 30x30 or larger, or 1 highly detailed impressive original statue, this needs to be very impressive.
 
-##### Lv3
+##### L3
 - two submissions of 80x80 or larger, or 4 highly detailed statues, these need to look good.
 - One submission of over 80x80, or 2 extremely detailed impressive original statues this needs to be very impressive
 
 
 # Notes
-* Mods may only promote up to Lv4
+* Mods may only promote up to L4
 * Mods and above may approve any level regardless of their level
-* Admins may only promote up to Lv6
+* Admins may only promote up to L6
 * NZnetwork operators may promote a player to any level regardless of builds, approval or denial votes etc.
 * NZnetwork operators may approve any levels and promote to any level
 * Cheating on an application or for a build will result in a level demotion and your application denied
