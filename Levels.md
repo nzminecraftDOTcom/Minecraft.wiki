@@ -62,7 +62,7 @@ Access to:
 # Applying for a level step by step
 
 1. Create and finish your builds
-2. Seek a player who has one level above the level you are applying for, e.g You are applying for Lv2, you need to seek a Lv3 or higher player
+2. Seek a player who has one level above the level you are applying for, e.g You are applying for L2, you need to seek a L3 or higher player
 3. Ask that player nicely to inspect your creations, they will give an approval or denial
 4. If approved: Seek a staff member and move on to step, the player who approved you should place a sign with their approval so we have proof of an initial approval
 5. If denied: Ask what can be improved, don't take it to heart, it is just a players opinion. Jump to step 1
