@@ -66,15 +66,13 @@ Community managers are not required to be online, nor are they required to assis
 
 This donor rank gets a custom tag of their choosing, a custom name colour of their choosing [Excluding the staff colours] they will get their head and a
 sign of recognition at the main server's hub spawn, if it is a group contribution everybody will get one.
-This rank is given to those who contribute in a very large way i.e help with server up-keep or maintenance by donating hardware etc to make the game 
-experience better for all. 
+This rank is given to those who contribute in a very large way i.e help with server up-keep or maintenance by donating hardware, funds etc to upgrade hardware etc to make the game experience better for all. You MUST contact server staff before you consider this rank!
 
 ## Kiwi
 
 Identified by a dark green **D** and dark green username in game
 
 This rank is given out to past and present players who have helped or are helping support the server in one or more ways
-See usb_hub if you are interested in this.
 
 ### Rank perks
 
