@@ -41,8 +41,9 @@
 - You can not mix/match /tpc and /tpa commands together. E.g /tpc username1 - [username1] "/tpaccept" will not work.
 
 ## Day and night control
-Certain [donors](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Ranks#donor-ranks) and [[lv#] ranks](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels#level-descriptions) will have access to day and night commands in creative worlds.
-$20 [donor](https://github.com/nzminecraftDOTcom/Minecraft/wiki/FAQ#how-do-i-donate) and higher, and [Lv4] has access to /day [world] and /dawn [world] in creative worlds only
+Certain [donors](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Ranks#donor-ranks) and [[l#] ranks](https://github.com/nzminecraftDOTcom/Minecraft/wiki/Levels#level-descriptions) will have access to day and night commands in creative worlds.
+$20 [donor](https://github.com/nzminecraftDOTcom/Minecraft/wiki/FAQ#how-do-i-donate) and higher, and [L4] has access to /time day and /time dawn in creative worlds only
+Level 6 [L6] recieves /time night and /time dusk in creative worlds only.
 
 ## Region protection
 - If you have a worldguarded area around your build and you are the owner of that region, you may add people to your region with the following commands
