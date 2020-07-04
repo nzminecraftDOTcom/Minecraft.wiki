@@ -62,6 +62,13 @@ Community managers are not required to be online, nor are they required to assis
 * If you wish to donate to our server, you can click [here](http://nzminecraft.buycraft.net/category/1313573) or you can run `/buy` as an in game command.
 ![NZnetwork Donor Ranks](https://i.imgur.com/Rtd7G9O.png)
 
+## GoldenKiwi
+
+This donor rank gets a custom tag of their choosing, a custom name colour of their choosing [Excluding the staff colours] they will get their head and a
+sign of recognition at the main server's hub spawn, if it is a group contribution everybody will get one.
+This rank is given to those who contribute in a very large way i.e help with server up-keep or maintenance by donating hardware etc to make the game 
+experience better for all. 
+
 ## Kiwi
 
 Identified by a dark green **D** and dark green username in game
