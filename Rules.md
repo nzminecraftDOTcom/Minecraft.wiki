@@ -2,7 +2,7 @@
 
 #### This page may be updated at any time, these rules are non-negotiable
 
-* **Clean chat** `You must keep all game chat PG and friendly, no swearing, rude language or images or attempting to avoid/avoiding the swear filters, any messages testing the system will result in action being taken - ALL SERVERS`
+* **Clean chat** `You must keep all game chat PG and friendly, no swearing, rude language or images or attempting to avoid/avoiding the swear filters, any messages testing the system will result in action being taken - ALL SERVERS` This server does NOT have a "Freedom of speech" allowance. These rules are not up for debate.
 
 * **Do not abuse server bugs** `report any bugs found to a staff member so they can be fixed - Bugs (Duping etc) are allowed to be used so long as they are GAME side and not server bugs in Anarchy only`
 
