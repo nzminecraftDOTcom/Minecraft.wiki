@@ -6,6 +6,8 @@
 
 * **Do not abuse server bugs** `report any bugs found to a staff member so they can be fixed - Bugs (Duping etc) are allowed to be used so long as they are GAME side and not server bugs in Anarchy only`
 
+* **Do not bring items across from single player/other servers using saved hotbars** `One warning then a ban, that is it. No exceptions.`
+
 * **Be nice to all players** `If someone asks you to stop doing something or to leave their base/area please do so`
 
 * ** DO NOT GRIEF EVER** `Griefing is not permitted at any time on any of the servers` **Hardcore and Anarchy are excluded from this rule**
