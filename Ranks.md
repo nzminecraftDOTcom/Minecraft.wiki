@@ -132,7 +132,8 @@ Players with this rank are the only players to have access to the following
 
 ## Default
 You wonderful people! 
-For an up to date command list join our Discord and check channel #Server-commands
-https://discord.gg/rJGmdxe
+
+
+* Donations or staff ranks do not put you above the rules of our servers/discord.
 
 
