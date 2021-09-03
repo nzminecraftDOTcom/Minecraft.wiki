@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/2An4rtQ.png)
 
-Our Discord https://discord.gg/YnDH33U
+Our Discord https://discord.gg/sw4GZvW
 
 ## Select an option below for information on that topic
 
