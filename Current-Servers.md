@@ -61,8 +61,3 @@ All servers have unlimited set homes except Hardcore
 ### World Edit Build
 Access through the hub portal
 * Level 2 and above get access to World Edit
-
-### Minigame servers:
-These servers are accssed through the Hub Portals
-- UHC
-- Build Battle
