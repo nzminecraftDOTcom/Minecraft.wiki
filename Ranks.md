@@ -77,7 +77,6 @@ This rank is given out to past and present players who have helped or are helpin
 ### Rank perks
 
 * `Time control in creative only worlds`
-* `Access to trails: Gold rain, wings, rainbow blocks`
 * `Access to /glow black, darkblue, darkgray, darkgreen, gray, green`
 * `More things as time comes`
 
@@ -89,7 +88,6 @@ This rank is given to a player when they donate $20 or more to the server.
 ### Rank perks
 
 * `Access to the /dawn [world] command in creative worlds`
-* `Access to Clay and Wart trails`
 * `Access to /glow Darkaqua`
 
 ## Kea
@@ -102,7 +100,6 @@ This rank is given to a player when they donate $10 or more to the server.
 
 * `Access to /day [world] in creative worlds`
 * `Access to the /skull command in creative worlds`
-* `Access to trails: Blood, Wheat blocks, Sea blocks, carpet blocks`
 * `Access to /glow blue`
 
 ## Kaka
@@ -114,7 +111,7 @@ This rank is give to a player when they donate $5 or more to the server.
 ### Rank perks
 
 * `/glow: aqua, gold`
-* `Trails: Flower blocks, ore blocks, redstone blocks, tear rain`
+
 
 
 ## Community Spirit
