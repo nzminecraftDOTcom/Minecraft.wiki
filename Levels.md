@@ -51,7 +51,7 @@ Achieved by building an outstanding creation and having 1 year or more of server
 
 Access to:
 * `/time night /time dusk in creative worlds`
-* `/glow darkgreen, gray, darkgray`
+* `/glow darkgreen, darkgray`
 * `A fancy green L6 tag`
 
 ## L7
