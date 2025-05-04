@@ -42,7 +42,7 @@ Access to:
 Achieved by building 4 excellent creations and having 4 or more months of server activity
 
 Access to:
-* `/glow gray`
+* `/glow gray, aqua`
 * `/item [item] in creative worlds`
 * `More soon`
 
