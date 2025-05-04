@@ -13,6 +13,9 @@
 ## L1
 The default level for any new player to the server
 
+Access to:
+* `/glow: yellow, darkpurple`
+
 ## L2
 Achieved by building a 20x20 minimum good looking build in any world
 
@@ -24,22 +27,22 @@ Access to:
 Achieved by building 4 20x20 minimum good looking builds in any world
 
 Access to:
-* `/glow darkblue`
+* `/glow blue, green`
 * `More soon`
 
 ## L4
 Achieved by building 6 very good creations and having 4 or more weeks of server activity
 
 Access to:
-* `/time dawn and /time day in creative worlds`
-* `/glow darkaqua`
+* `/time day in creative worlds`
+* `/glow darkaqua, gold`
 * `More soon`
 
 ## L5
 Achieved by building 4 excellent creations and having 4 or more months of server activity
 
 Access to:
-* `/glow blue`
+* `/glow blue, gray`
 * `/item [item] in creative worlds`
 * `More soon`
 
@@ -48,7 +51,7 @@ Achieved by building an outstanding creation and having 1 year or more of server
 
 Access to:
 * `/time night /time dusk in creative worlds`
-* `/glow green`
+* `/glow darkgreen, gray, darkgray`
 * `A fancy green L6 tag`
 
 ## L7
@@ -56,7 +59,7 @@ Achieved by already being L6 first, L7 builds are required to be built in 100% s
 
 Access to:
 * `It's a surprise`
-* `/glow darkgreen`
+* `/glow darkblue`
 * `Super fancy L7 tag`
 
 # Applying for a level step by step
