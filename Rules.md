@@ -4,7 +4,7 @@
 
 * **Clean chat** `You must keep all game chat PG and friendly, no swearing, rude language or images or attempting to avoid/avoiding the swear filters, any messages testing the system will result in action being taken - ALL SERVERS` This server does NOT have a "Freedom of speech" allowance. These rules are not up for debate.
 
-* **Do not abuse server bugs** `report any bugs found to a staff member so they can be fixed - Bugs (Duping etc) are allowed to be used so long as they are GAME** side and not server bugs in Anarchy only`
+* **Do not abuse server bugs** `report any bugs found to a staff member so they can be fixed. Duping etc will be dealt with case by case.`
 
 * **Do not bring items across from single player/other servers using saved hotbars** `One warning then a ban, that is it. No exceptions.`
 
@@ -39,5 +39,5 @@
 
 **Bans:** You are responsible for anything your account does on the NZnetwork Minecraft server and or NZnetwork Discord server. It does not matter who is on the account at the time, if the account has a ban issued the ban will stay in place. NZnetwork are not responsible for what goes on when your account is in use. **This is non-negotiable**.
 
-** Game side bugs are bugs that are ONLY repeatable on an unmodified instance of Minecraft, they do NOT make use of any bugs in plugins. If you can not reproduce the bug/glitch on an unmodified version identical to that the server is running; you may not use the bug/glitch.
+
 
