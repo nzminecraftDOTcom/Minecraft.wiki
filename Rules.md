@@ -32,7 +32,7 @@
 
 * **Alts** `Alt accounts may be used, for video production, afk farms etc. Alts are not allowed to be used on the Hardcore server`
 
-* **Do not use client modifications / cheats** `Hacked clients, unlegitimate mods, stolen alt accounts etc will result in a permanent ban on any account you bring onto the server regardless of how long you have been a member of NZnetwork`
+* **Do not use client modifications / cheats** `Hacked clients, unlegitimate mods, texture and resource packs that modify the intended gameplay (i.e xray, allow you to see through walls/floors/lava/any solid block that should be non-seethrough). Any use of stolen minecraft accounts etc will result in a permanent non-negotiable ban from all NZNetwork servers`
 
 * **Do not argue with anybody** `take it to a private message or bring it to the attention of a staff member if it is serious`
 
